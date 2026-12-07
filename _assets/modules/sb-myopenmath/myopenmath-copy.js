@@ -1,7 +1,7 @@
 (function(exports) {
 
 Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
-//#region ../../devel/site_builder/plugins/teaching/client/copy-button.ts
+//#region ../../../opt/site_builder/plugins/teaching/client/copy-button.ts
 /**
 	* Generic copy-to-clipboard button helper (used by `sb-myopenmath`).
 	* Behaviour: on click the text is copied; the label shows "Copied" or "Copy failed" for 1.8 s
@@ -53,7 +53,7 @@ Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
 	}
 
 //#endregion
-//#region ../../devel/site_builder/plugins/teaching/assets/myopenmath-copy.ts
+//#region ../../../opt/site_builder/plugins/teaching/assets/myopenmath-copy.ts
 /**
 	* Client entry of `sb-myopenmath`: wires the copy buttons
 	* (`[data-sb-ui="chrome:sb-myopenmath/copy"] > button`) to the shell's copy
